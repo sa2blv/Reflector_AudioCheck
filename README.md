@@ -60,14 +60,14 @@ Add one user to the `svxreflector.conf` of the GeuReflector:
 
 ```ini
 [USERS]
-OE9SAU-AC=audiocheck
+A1BCD-AC=audiocheck
 
 [PASSWORDS]
 audiocheck="a-long-secret-password"
 ```
 
 The callsign must match `ACCEPT_CALLSIGN`. With the default setting e.g.
-`OE9SAU-AC` is valid (suffix max. 3 characters), `AUDIOCHECK` is not.
+`A1BCD` is valid (suffix max. 3 characters), `AUDIOCHECK` is not.
 
 **Keep TG 9998 local.** Without the patch the reflector treats TG 9998
 like any other TG. To keep it off the trunks, add to every trunk section:
@@ -94,7 +94,7 @@ All settings are stored in a config file in INI format (same style as
 [REFLECTOR]
 HOST=127.0.0.1
 PORT=5300
-CALLSIGN=OE9SAU-AC
+CALLSIGN=A1BCD
 AUTH_KEY="a-long-secret-password"
 TG=9998
 
@@ -258,8 +258,8 @@ level and measures an echo coming back. `-hum` adds hum (100/150/250 Hz),
 `-tone=false` sends hum only:
 
 ```sh
-go run ./cmd/testtalker -host 127.0.0.1 -callsign OE9TST -auth-key xxx -level -20
-go run ./cmd/testtalker -host 127.0.0.1 -callsign OE9TST -auth-key xxx -tone=false -hum -50
+go run ./cmd/testtalker -host 127.0.0.1 -callsign A1BCD -auth-key xxx -level -20
+go run ./cmd/testtalker -host 127.0.0.1 -callsign A1BCD -auth-key xxx -tone=false -hum -50
 ```
 
 (Add a second user to `[USERS]` for this.)

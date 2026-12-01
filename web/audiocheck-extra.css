@@ -1,0 +1,115 @@
+/* AudioCheck extras: spectrum, mains hum, live listening */
+
+.spectrum-panel {
+  background: #161b22;
+  border: 1px solid #444c56;
+  border-radius: 8px;
+  padding: 14px 18px 12px;
+  margin-top: 18px;
+}
+
+.spectrum-panel h3 {
+  margin: 0 0 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.spectrum-state {
+  font-size: 13px;
+  font-weight: normal;
+  color: #8b949e;
+}
+
+#spectrum {
+  display: block;
+  width: 100%;
+  height: 190px;
+}
+
+.hum-state {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #8b949e;
+}
+
+.hum-state.good { color: #3fb950; }
+.hum-state.bad  { color: #f85149; }
+
+.listen {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.listen button {
+  padding: 9px 18px;
+  border: 1px solid #8b949e;
+  border-radius: 6px;
+  background: #30363d;
+  color: #e6edf3;
+  cursor: pointer;
+  min-width: 110px;
+}
+
+.listen button.playing {
+  background: #238636;
+  border-color: #3fb950;
+}
+
+.listen label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.listen input[type=range] {
+  width: 130px;
+  accent-color: #3fb950;
+}
+
+.listen-state {
+  color: #8b949e;
+  font-size: 13px;
+}
+
+/* Credit line at the bottom of the page.
+   At the bottom of the window when the page is short, after the content
+   when the page is longer than the window. */
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  padding-bottom: 44px;
+}
+
+.credit {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 12px 0;
+  border-top: 1px solid #30363d;
+  color: #8b949e;
+  font-size: 12px;
+  text-align: center;
+}
+
+.credit strong {
+  color: #e6edf3;
+}
+
+.credit a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+.credit a:hover {
+  text-decoration: underline;
+}

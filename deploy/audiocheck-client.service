@@ -1,0 +1,19 @@
+[Unit]
+Description=GeuReflector AudioCheck client (TG 9998)
+After=network-online.target svxreflector.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/audiocheck-client -config /etc/audiocheck-client/audiocheck-client.conf
+Restart=always
+RestartSec=5
+User=audiocheck
+Group=audiocheck
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

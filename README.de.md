@@ -62,14 +62,14 @@ In der `svxreflector.conf` des GeuReflectors einen Benutzer anlegen:
 
 ```ini
 [USERS]
-OE9SAU-AC=audiocheck
+A1BCD=audiocheck
 
 [PASSWORDS]
 audiocheck="ein-langes-geheimes-passwort"
 ```
 
 Das Rufzeichen muss zu `ACCEPT_CALLSIGN` passen. Mit der
-Standardeinstellung ist z. B. `OE9SAU-AC` gültig (Suffix max. 3 Zeichen),
+Standardeinstellung ist z. B. `A1BCD` gültig (Suffix max. 3 Zeichen),
 `AUDIOCHECK` dagegen nicht.
 
 **TG 9998 lokal halten.** Ohne Patch behandelt der Reflektor TG 9998 wie
@@ -98,7 +98,7 @@ Alle Einstellungen stehen in einer Konfigurationsdatei im INI-Format
 [REFLECTOR]
 HOST=127.0.0.1
 PORT=5300
-CALLSIGN=OE9SAU-AC
+CALLSIGN=A1BCD
 AUTH_KEY="ein-langes-geheimes-passwort"
 TG=9998
 
@@ -265,8 +265,8 @@ mit bekanntem Pegel und misst ein zurückkommendes Echo. Mit `-hum` wird
 Brumm (100/150/250 Hz) beigemischt, mit `-tone=false` nur Brumm gesendet:
 
 ```sh
-go run ./cmd/testtalker -host 127.0.0.1 -callsign OE9TST -auth-key xxx -level -20
-go run ./cmd/testtalker -host 127.0.0.1 -callsign OE9TST -auth-key xxx -tone=false -hum -50
+go run ./cmd/testtalker -host 127.0.0.1 -callsign A1BCD -auth-key xxx -level -20
+go run ./cmd/testtalker -host 127.0.0.1 -callsign A1BCD -auth-key xxx -tone=false -hum -50
 ```
 
 (Dafür einen zweiten Benutzer in `[USERS]` anlegen.)
